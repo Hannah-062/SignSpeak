@@ -1,0 +1,11 @@
+streamlit
+opencv-python
+torch
+torchvision
+timm
+gTTS
+groq
+numpy
+pillow
+requests
+twilio
